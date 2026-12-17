@@ -59,5 +59,5 @@ Downloads and guides: [micropython.org](https://micropython.org).
 
 ## Keep learning
 
-See the *Hacker Academy Learning Resources* handout for more links: Python, Linux,
-microcontrollers, parts, soldering, and text adventure games.
+See the **[Hacker Academy Learning Resources handout](learning-resources.pdf)** (PDF, 2 pages) for more links:
+Python, Linux, microcontrollers, parts, soldering, and text adventure games.
